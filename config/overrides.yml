@@ -1,0 +1,30 @@
+# Shared editor defaults consumed by lib/defaults.sh.
+version: 1
+
+defaults:
+  indent_style: space
+  indent_size: 4
+  trim_trailing: true
+  insert_final_newline: true
+
+languages:
+  python:
+    indent_style: space
+    indent_size: 4
+    trim_trailing: true
+  go:
+    indent_style: tab
+    indent_size: 4
+    trim_trailing: true
+  yaml:
+    indent_style: space
+    indent_size: 2
+    trim_trailing: true
+  markdown:
+    indent_style: space
+    indent_size: 2
+    trim_trailing: false
+  makefile:
+    indent_style: tab
+    indent_size: 8
+    trim_trailing: false
